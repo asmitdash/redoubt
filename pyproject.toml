@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "redoubt"
+version = "0.1.0"
+description = "Static prompt-injection scanner for RAG corpora: catches jailbreak signatures, encoded payloads, hidden instructions, and role-play inducements before they reach the LLM."
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "Asmit Dash" }]
+license = { text = "MIT" }
+keywords = ["rag", "llm", "security", "prompt-injection", "jailbreak", "owasp", "lint", "audit"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Information Technology",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Security",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = []
+
+[project.optional-dependencies]
+pdf = ["fpdf2>=2.7"]
+dev = ["pytest>=7", "fpdf2>=2.7"]
+
+[project.urls]
+Homepage = "https://github.com/asmitdash/redoubt"
+Issues = "https://github.com/asmitdash/redoubt/issues"
+
+[tool.setuptools]
+py-modules = ["redoubt"]
